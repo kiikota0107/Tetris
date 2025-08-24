@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kiiko\\source\\repos\\Tetris\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|C:\\Users\\kiiko\\source\\repos\\Tetris\\tetris\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|solutionrelative:tetris\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|c:\\users\\kiiko\\source\\repos\\tetris\\tetris\\block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|solutionrelative:tetris\\block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|C:\\Users\\kiiko\\source\\repos\\Tetris\\tetris\\z_block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|solutionrelative:tetris\\z_block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|C:\\Users\\kiiko\\source\\repos\\Tetris\\tetris\\i_block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|solutionrelative:tetris\\i_block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|C:\\Users\\kiiko\\source\\repos\\Tetris\\tetris\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|solutionrelative:tetris\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|C:\\Users\\kiiko\\source\\repos\\Tetris\\tetris\\s_block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|solutionrelative:tetris\\s_block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|C:\\Users\\kiiko\\source\\repos\\Tetris\\tetris\\t_block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|solutionrelative:tetris\\t_block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|C:\\Users\\kiiko\\source\\repos\\Tetris\\tetris\\j_block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|solutionrelative:tetris\\j_block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|C:\\Users\\kiiko\\source\\repos\\Tetris\\tetris\\l_block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|solutionrelative:tetris\\l_block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|C:\\Users\\kiiko\\source\\repos\\Tetris\\tetris\\o_block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD5C8D6A-C791-4812-B8FF-C20BCBC07FA2}|Tetris\\Tetris.csproj|solutionrelative:tetris\\o_block.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "O_Block.cs",
+              "DocumentMoniker": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\O_Block.cs",
+              "RelativeDocumentMoniker": "Tetris\\O_Block.cs",
+              "ToolTip": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\O_Block.cs",
+              "RelativeToolTip": "Tetris\\O_Block.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T07:09:24.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "L_Block.cs",
+              "DocumentMoniker": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\L_Block.cs",
+              "RelativeDocumentMoniker": "Tetris\\L_Block.cs",
+              "ToolTip": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\L_Block.cs",
+              "RelativeToolTip": "Tetris\\L_Block.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T07:08:16.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "J_Block.cs",
+              "DocumentMoniker": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\J_Block.cs",
+              "RelativeDocumentMoniker": "Tetris\\J_Block.cs",
+              "ToolTip": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\J_Block.cs",
+              "RelativeToolTip": "Tetris\\J_Block.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T07:06:58.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "I_Block.cs",
+              "DocumentMoniker": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\I_Block.cs",
+              "RelativeDocumentMoniker": "Tetris\\I_Block.cs",
+              "ToolTip": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\I_Block.cs",
+              "RelativeToolTip": "Tetris\\I_Block.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T07:05:19.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "T_Block.cs",
+              "DocumentMoniker": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\T_Block.cs",
+              "RelativeDocumentMoniker": "Tetris\\T_Block.cs",
+              "ToolTip": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\T_Block.cs",
+              "RelativeToolTip": "Tetris\\T_Block.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T07:03:40.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "S_Block.cs",
+              "DocumentMoniker": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\S_Block.cs",
+              "RelativeDocumentMoniker": "Tetris\\S_Block.cs",
+              "ToolTip": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\S_Block.cs",
+              "RelativeToolTip": "Tetris\\S_Block.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T06:58:15.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Z_Block.cs",
+              "DocumentMoniker": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\Z_Block.cs",
+              "RelativeDocumentMoniker": "Tetris\\Z_Block.cs",
+              "ToolTip": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\Z_Block.cs",
+              "RelativeToolTip": "Tetris\\Z_Block.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T06:52:34.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Block.cs",
+              "DocumentMoniker": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\Block.cs",
+              "RelativeDocumentMoniker": "Tetris\\Block.cs",
+              "ToolTip": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\Block.cs",
+              "RelativeToolTip": "Tetris\\Block.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAwIkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:21:08.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\Form1.cs",
+              "RelativeDocumentMoniker": "Tetris\\Form1.cs",
+              "ToolTip": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\Form1.cs",
+              "RelativeToolTip": "Tetris\\Form1.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAAJEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T23:56:04.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [\u30C7\u30B6\u30A4\u30F3]",
+              "DocumentMoniker": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\Form1.cs",
+              "RelativeDocumentMoniker": "Tetris\\Form1.cs",
+              "ToolTip": "C:\\Users\\kiiko\\source\\repos\\Tetris\\Tetris\\Form1.cs [\u30C7\u30B6\u30A4\u30F3]",
+              "RelativeToolTip": "Tetris\\Form1.cs [\u30C7\u30B6\u30A4\u30F3]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T23:50:17.166Z",
+              "EditorCaption": " [\u30C7\u30B6\u30A4\u30F3]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
